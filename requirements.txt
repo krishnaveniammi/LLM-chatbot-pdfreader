@@ -1,0 +1,36 @@
+# TinyLlama RAG requirements
+# Core ML/NLP libraries
+sentence-transformers==2.2.2
+torch==2.4.0
+transformers==4.44.0
+
+# Vector store (FAISS)
+faiss-cpu==1.12.0
+
+# PDF and document handling
+pdfplumber==0.11.0
+PyPDF2==3.0.1
+python-docx==1.1.0
+
+# LangChain ecosystem
+langchain==0.1.16
+langchain-community==0.0.30
+langchain-core==0.1.52
+langchain-text-splitters==0.0.1
+langchain-perplexity==0.0.7
+
+# Web app (Streamlit)
+streamlit==1.37.1
+streamlit-chat==0.1.1
+python-dotenv==1.0.1
+
+# Utilities
+tqdm==4.66.4
+requests==2.32.3
+
+# Document loaders (required by langchain)
+docx2txt==0.8
+pypdf==4.2.0
+
+pydantic==1.10.13
+openai==0.28.1
